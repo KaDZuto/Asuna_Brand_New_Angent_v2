@@ -1,0 +1,59 @@
+{
+  "name": "asuna-pickup-trainer",
+  "productName": "Asuna Pickup Trainer",
+  "version": "1.0.0",
+  "description": "Отдельное приложение-тренажёр знакомств: случайное место/ситуация/характер каждый заход, Live2D-аватар Асуна, голос (VAD + Whisper + Silero TTS). Ничего не сохраняется на диск.",
+  "main": "main.js",
+  "author": "you",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.vectorheart.asuna.pickup",
+    "productName": "Asuna Pickup Trainer",
+    "files": [
+      "main.js",
+      "preload.js",
+      "llm.js",
+      "store.js",
+      "renderer/**/*",
+      "resources/**/*",
+      "server/**/*",
+      "!resources/agent_skills_reference.py",
+      "!server/venv/**/*"
+    ],
+    "extraMetadata": {
+      "main": "main.js"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "build/icon.png",
+      "category": "public.app-category.entertainment"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "icon": "build/icon.png",
+      "category": "Game"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

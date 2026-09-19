@@ -1,0 +1,42 @@
+RVC runtime bundled inside AsunaTesting
+========================================
+
+Root:
+  server\rvc_runtime\
+
+RVC code:
+  infer\cli.py
+  infer\vc\
+  infer\module\
+  configs\v2\48k.json
+  i18n\
+  tools\
+
+Voice model:
+  assets\weights\Asuna_YuukiAsuna.pth
+  assets\indices\Asuna_YuukiAsuna_v2.index
+
+Feature and pitch models:
+  assets\hubert_base\pytorch_model.bin
+  assets\hubert_base\preprocessor_config.json
+  assets\rmvpe\rmvpe.pt
+
+Audio decoder:
+  ffmpeg.exe
+  avcodec-*.dll
+  avdevice-*.dll
+  avfilter-*.dll
+  avformat-*.dll
+  avutil-*.dll
+  swresample-*.dll
+  swscale-*.dll
+
+Source:
+  https://huggingface.co/MahdeenSky/MahdeenSkyRVC
+
+The Python CUDA environment is shared with the existing RVC installation:
+  C:\RVC\RVC\.venv\Scripts\python.exe
+
+The NVIDIA driver and CUDA runtime are machine-level prerequisites and cannot be
+bundled as ordinary project files. The launcher checks this interpreter before
+starting the server.

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(sed -i '622s/.*/        resultText = `Ошибка при выполнении инструмента: ${err.message || err}`;/' main.js)",
+      "Bash(sed -i '628s/.*/      userMessage: `[Результат инструмента \"${call.name}\"]: ${resultText}\\\\n\\\\nТеперь дай обычный ответ пользователю на русском, в характере, и заверши блоком <live2d>.`,/' main.js)",
+      "Bash(cp *)",
+      "Bash(python3 *)"
+    ]
+  }
+}
