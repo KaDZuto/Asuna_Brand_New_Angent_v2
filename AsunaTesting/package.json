@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "description": "Отдельное приложение-тренажёр знакомств: случайное место/ситуация/характер каждый заход, Live2D-аватар Асуна, голос (VAD + Whisper + Silero TTS). Ничего не сохраняется на диск.",
   "main": "main.js",
-  "author": "you",
-  "license": "UNLICENSED",
+  "author": "Alexius (KaDZuto)",
+  "license": "SEE LICENSE IN ../LICENSE",
   "private": true,
   "scripts": {
     "start": "electron .",
